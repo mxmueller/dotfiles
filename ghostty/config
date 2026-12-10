@@ -1,2 +1,17 @@
 theme = cyberdream
+
+# Font
 font-family = JetBrainsMono Nerd Font
+font-size = 15
+
+# Transparent background with blur
+background-opacity = 0.85
+background-blur = 20
+
+# Title bar blends into the window background
+macos-titlebar-style = transparent
+
+# Space between text and window edge
+window-padding-x = 16
+window-padding-y = 12
+window-padding-balance = true
