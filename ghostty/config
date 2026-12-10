@@ -1,14 +1,20 @@
 theme = cyberdream
+window-theme = ghostty
+
+# App icon
+macos-icon = holographic
+macos-icon-ghost-color = #06FCFC
 
 # Font
 font-family = JetBrainsMono Nerd Font
 font-size = 15
 
-# Transparent background with blur
-background-opacity = 0.85
-background-blur = 20
+# Transparent background with macOS glass blur
+background-opacity = 0.9
+background-blur = macos-glass-regular
 
-# Title bar blends into the window background
+# Title bar visible, blends into the window background
+window-decoration = auto
 macos-titlebar-style = transparent
 
 # Space between text and window edge
