@@ -1,3 +1,8 @@
+# Homebrew on PATH (also for non-login shells)
+if [[ -x /opt/homebrew/bin/brew ]] && ! command -v brew &>/dev/null; then
+  eval "$(/opt/homebrew/bin/brew shellenv zsh)"
+fi
+
 # Homebrew completions
 if type brew &>/dev/null; then
   FPATH="$(brew --prefix)/share/zsh/site-functions:$FPATH"
